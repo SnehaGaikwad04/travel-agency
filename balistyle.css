@@ -1,0 +1,196 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Helvetica Neue', Arial, sans-serif;
+    line-height: 1.8;
+    color: #1a1a1a;
+    background: #ffffff;
+}
+
+.header {
+    padding: 80px 20px 60px;
+    text-align: center;
+    border-bottom: 1px solid #ffffff;
+    /* height: 400px; */
+    background-size: cover;
+    background-position: center;
+}
+
+.header h1 {
+    font-size: 5rem;
+    font-weight: 300;
+    letter-spacing: -1px;
+    margin-bottom: 15px;
+    color: #ffffff;
+    text-shadow: 0 0 15px rgb(0, 0, 0, 1);
+}
+
+.header p {
+    font-size: 1rem;
+    color: #ffffff;
+    font-weight: 300;
+    text-shadow: 0 0 20px rgba(0, 0, 0, 1);
+}
+
+.container {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 80px 40px 40px;
+    background-color: #ffffff;
+}
+
+.about {
+    max-width: 1000px;
+    margin: 0 auto;
+    background: white;
+    padding: 50px;
+    border-radius: 15px;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.1);
+    margin-bottom: 80px;
+}
+
+.about h2 {
+    font-size: 1.4rem;
+    font-weight: 400;
+    margin-bottom: 30px;
+    color: #1a1a1a;
+}
+
+.about p {
+    color: #4a4a4a;
+    margin-bottom: 25px;
+    font-size: 1.05rem;
+    max-width: 800px;
+}
+
+.section-title {
+    font-size: 1.4rem;
+    font-weight: 400;
+    margin-bottom: 60px;
+    text-align: center;
+}
+
+.tours {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 60px 40px;
+    margin-bottom: 80px;
+}
+
+.tour {
+    padding: 40px 30px;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.1);
+    border-radius: 10px;
+}
+
+.tour-number {
+    font-size: 0.85rem;
+    color: #999;
+    margin-bottom: 15px;
+    letter-spacing: 1px;
+}
+
+.tour h3 {
+    font-size: 1.3rem;
+    font-weight: 400;
+    margin-bottom: 20px;
+    color: #1a1a1a;
+}
+
+.tour-info {
+    color: #666;
+    font-size: 0.95rem;
+    margin-bottom: 20px;
+}
+
+.tour-list {
+    list-style: none;
+    margin-bottom: 30px;
+}
+
+.tour-list li {
+    color: #666;
+    padding: 8px 0;
+    font-size: 0.95rem;
+}
+
+.tour-list li:before {
+    content: "—";
+    margin-right: 10px;
+    color: #ccc;
+}
+
+.tour-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: 20px;
+}
+
+.price {
+    font-size: 1.5rem;
+    color: #1a1a1a;
+    font-weight: 300;
+}
+
+.rev-btn {
+    background: #286caf;
+    text-align: center;
+    color: white;
+    border: none;
+    padding: 12px 30px;
+    font-size: 0.9rem;
+    cursor: pointer;
+    letter-spacing: 1px;
+    transition: background 0.3s;
+}
+
+.rev-btn:hover {
+    background: #14518e;
+}
+
+.contact {
+    text-align: center;
+    padding: 60px 20px;
+    border-top: 1px solid #e0e0e0;
+}
+
+.contact h2 {
+    font-size: 1.4rem;
+    font-weight: 400;
+    margin-bottom: 30px;
+}
+
+.contact p {
+    color: #666;
+    margin: 10px 0;
+    font-size: 0.95rem;
+}
+
+.footer {
+    text-align: center;
+    padding: 40px 20px;
+    color: #999;
+    font-size: 0.85rem;
+    border-top: 1px solid #e0e0e0;
+    margin-top: 60px;
+}
+
+@media (max-width: 768px) {
+    .tours {
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+
+    .container {
+        padding: 60px 20px;
+    }
+
+    .header h1 {
+        font-size: 2rem;
+    }
+}
